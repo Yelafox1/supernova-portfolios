@@ -10,8 +10,8 @@ Paper portfolios, percent return since November 11, 2026, compared with SPY.
 
 | Portfolio | Start value (Nov 11, 2026) | Latest close | Return | SPY same period |
 |---|---|---|---|---|
-| SuperNova Orbit | $6,760.60 | $6,548.18 (Dec 3) | -3.14% | -1.43% |
-| SuperNova Pulsar | $6,988.14 | $6,928.61 (Dec 2) | -0.85% | -1.47% |
+| SuperNova Orbit | $6,760.60 | $6,415.33 (Dec 4) | -5.11% | -2.91% |
+| SuperNova Pulsar | $6,988.14 | $6,888.11 (Dec 4) | -1.43% | -2.91% |
 
 **SuperNova Orbit** is a concentrated growth portfolio of up to 20 high-conviction U.S. stocks, built to compete against the S&P 500. It pairs leaders in fast-growing themes like technology with a core of high-quality companies, and shifts weight toward what is working. Risk is managed with strict position and sector limits, a small cash buffer and a disciplined drawdown process. I do not trade it on a fixed schedule; I only make changes when my risk and position triggers fire.
 
