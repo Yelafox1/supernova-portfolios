@@ -118,3 +118,28 @@ timestamp_ct,ticker,side,shares,price,reason,source_id
 2026-11-27 (CT session),PGR,BUY,0.0634,239.21,I added to Progressive (PGR). Part of a small top-up across the portfolio to bring holdings up to their planned weights.,34fcfc394440
 2026-11-27 (CT session),TSM,SELL,0.0381,353.34,Trimmed Taiwan Semiconductor (TSM) slightly at the close to keep its weight in line with the rest of the portfolio.,43200a7befa8
 2026-11-27 (CT session),V,BUY,0.0208,428.45,I added to Visa (V). Part of a small top-up across the portfolio to bring holdings up to their planned weights.,0aaace5a8285
+2026-12-04 (CT session),ABBV,SELL,0.6297,289.55,Exited in the Dec 2 Orbit rebalance (records sync).,ca81bb6e1710
+2026-12-04 (CT session),ADMA,SELL,19.9314,12.97,Exited in the Dec 2 Orbit rebalance (records sync).,f87de3ce6a1e
+2026-12-04 (CT session),AMZN,BUY,0.3270,254.52,Bought as part of my regular review.,d41c91490e08
+2026-12-04 (CT session),ANT,BUY,2.5376,126.00,Bought as part of my regular review.,36742559bc73
+2026-12-04 (CT session),ASML,SELL,0.1834,1323.35,Exited in the Dec 2 Orbit rebalance (records sync).,bfab7d2ba95e
+2026-12-04 (CT session),AVGO,SELL,0.0663,317.18,Sold as part of my regular review.,58cef72bc955
+2026-12-04 (CT session),BRK-B,SELL,0.6757,581.95,Exited in the Dec 2 Orbit rebalance (records sync).,4ed4883198d7
+2026-12-04 (CT session),GEV,SELL,0.3450,785.17,Exited in the Dec 2 Orbit rebalance (records sync).,61fcb770e7b4
+2026-12-04 (CT session),GOOGL,SELL,0.6793,285.39,Sold as part of my regular review.,2293f9b629b7
+2026-12-04 (CT session),LLY,SELL,0.1632,1424.07,Sold as part of my regular review.,374f34b4b9b3
+2026-12-04 (CT session),MA,SELL,0.6071,668.06,Exited in the Dec 2 Orbit rebalance (records sync).,53b3f995a258
+2026-12-04 (CT session),META,BUY,0.3265,625.70,Bought as part of my regular review.,935d5748d1af
+2026-12-04 (CT session),MSFT,BUY,0.0224,450.00,Bought as part of my regular review.,29ab45f57066
+2026-12-04 (CT session),MU,BUY,0.6820,727.08,Bought as part of my regular review.,d1c91af326cc
+2026-12-04 (CT session),NBIX,BUY,1.9314,174.66,Bought as part of my regular review.,e844e0c62441
+2026-12-04 (CT session),NFLX,SELL,6.7896,57.98,Exited in the Dec 2 Orbit rebalance (records sync).,bef5a65b504a
+2026-12-04 (CT session),NU,BUY,25.7489,11.99,Bought as part of my regular review.,e7e57eac5bc7
+2026-12-04 (CT session),NVDA,BUY,0.7110,138.81,Bought as part of my regular review.,1f2886a36c23
+2026-12-04 (CT session),PGR,SELL,1.9138,229.16,Exited in the Dec 2 Orbit rebalance (records sync).,7304c2f847c9
+2026-12-04 (CT session),SCHW,BUY,3.5771,89.89,Bought as part of my regular review.,ce31bab27896
+2026-12-04 (CT session),SE,BUY,4.8410,69.02,Bought as part of my regular review.,2bcc0c54fc10
+2026-12-04 (CT session),TMUS,BUY,1.9790,168.17,Bought as part of my regular review.,08ec0dfd9d6a
+2026-12-04 (CT session),TSM,BUY,0.2438,358.41,Bought as part of my regular review.,cbfeedff2b03
+2026-12-04 (CT session),V,SELL,0.8464,430.97,Exited in the Dec 2 Orbit rebalance (records sync).,7b13409d0187
+2026-12-04 (CT session),VST,BUY,3.5933,129.05,Bought as part of my regular review.,bc00c9200884
