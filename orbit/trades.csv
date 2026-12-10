@@ -143,3 +143,51 @@ timestamp_ct,ticker,side,shares,price,reason,source_id
 2026-12-04 (CT session),TSM,BUY,0.2438,358.41,Bought as part of my regular review.,cbfeedff2b03
 2026-12-04 (CT session),V,SELL,0.8464,430.97,Exited in the Dec 2 Orbit rebalance (records sync).,7b13409d0187
 2026-12-04 (CT session),VST,BUY,3.5933,129.05,Bought as part of my regular review.,bc00c9200884
+2026-12-08 (CT session),AMZN,BUY,0.0320,259.43,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,5824279786c0
+2026-12-08 (CT session),ANT,BUY,0.0267,116.80,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,ed188b6eb6e6
+2026-12-08 (CT session),AVGO,SELL,0.0066,312.04,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,56cef4b72b7b
+2026-12-08 (CT session),GOOGL,BUY,0.0515,284.55,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,bc28b3e3fa25
+2026-12-08 (CT session),LLY,BUY,0.0056,1424.10,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,259173cc7928
+2026-12-08 (CT session),META,BUY,0.0076,660.62,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,cb9471adc506
+2026-12-08 (CT session),MSFT,SELL,0.0079,476.88,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,6580cf12d2e5
+2026-12-08 (CT session),MU,BUY,0.0122,665.15,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,9efd36ce9910
+2026-12-08 (CT session),NBIX,SELL,0.0038,163.65,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,9957d792be65
+2026-12-08 (CT session),NU,BUY,0.4990,12.01,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,8638dd8b55c4
+2026-12-08 (CT session),NVDA,SELL,0.0156,129.86,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,c331ec0e4ac6
+2026-12-08 (CT session),SCHW,SELL,0.0199,94.17,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,5c7ffa727e06
+2026-12-08 (CT session),SE,SELL,0.0541,73.40,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,e9a89d6a5f83
+2026-12-08 (CT session),TMUS,SELL,0.0861,165.34,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,dfe480151f66
+2026-12-08 (CT session),TSM,SELL,0.0188,337.64,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,d9b6272f049d
+2026-12-08 (CT session),VST,SELL,0.1393,131.05,Dec 8 deposit: I added money to Orbit. Share counts are adjusted so the deposit is not counted as a gain.,1f65429901aa
+2026-12-09 (CT session),AMZN,SELL,0.0185,257.55,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",0b8762637d27
+2026-12-09 (CT session),ANT,BUY,0.0085,118.47,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",c556eccd5547
+2026-12-09 (CT session),AVGO,BUY,0.0040,316.37,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",b35e5274b2f8
+2026-12-09 (CT session),GOOGL,BUY,0.0044,282.54,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",d0e3d6728942
+2026-12-09 (CT session),LLY,BUY,0.0029,1407.69,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",b9ce3f878ec5
+2026-12-09 (CT session),META,SELL,0.0070,651.17,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",906504f41c68
+2026-12-09 (CT session),MSFT,BUY,0.0118,457.89,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",56f899d8b023
+2026-12-09 (CT session),MU,SELL,0.0095,739.08,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",e2fcdee1f14d
+2026-12-09 (CT session),NBIX,SELL,0.0011,168.93,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",15d503702c7a
+2026-12-09 (CT session),NU,SELL,0.6902,13.03,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",adf6c7e0e653
+2026-12-09 (CT session),NVDA,BUY,0.0126,132.82,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",6de3061bc4d6
+2026-12-09 (CT session),SCHW,SELL,0.0122,93.41,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",30679753d966
+2026-12-09 (CT session),SE,SELL,0.0070,72.98,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",27e88ba42b20
+2026-12-09 (CT session),TMUS,BUY,0.0493,163.15,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",dea4d09d0d91
+2026-12-09 (CT session),TSM,SELL,0.0043,341.43,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",f79ae501c013
+2026-12-09 (CT session),VST,BUY,0.0436,137.04,"Dec 9 buys included so holdings match. Treated as a deposit for the return, so the added money is not counted as a gain.",fad5608b9b01
+2026-12-10 (CT session),AMZN,SELL,0.0033,249.89,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",c0920441b87e
+2026-12-10 (CT session),ANT,SELL,0.2612,116.20,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",531d60a0856e
+2026-12-10 (CT session),AVGO,BUY,0.3912,322.66,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",2fa95e3a30a2
+2026-12-10 (CT session),GOOGL,SELL,0.0034,271.98,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",84d8ced32675
+2026-12-10 (CT session),LLY,SELL,0.0042,1369.98,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",fcf5dea60d3b
+2026-12-10 (CT session),META,SELL,0.0420,649.34,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",bb0b3f57dd07
+2026-12-10 (CT session),MSFT,SELL,0.1552,441.60,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",6885c93168b7
+2026-12-10 (CT session),MU,SELL,0.0297,709.77,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",ce245ca11da0
+2026-12-10 (CT session),NBIX,SELL,0.0036,165.35,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",8468f285e84d
+2026-12-10 (CT session),NU,SELL,0.0476,12.23,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",a0e4eca95012
+2026-12-10 (CT session),NVDA,BUY,0.3878,125.57,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",226bc310a9a7
+2026-12-10 (CT session),SCHW,SELL,0.0795,92.46,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",893ee1944944
+2026-12-10 (CT session),SE,SELL,0.2102,69.48,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",9cbcc0a1bade
+2026-12-10 (CT session),TMUS,SELL,0.0036,161.43,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",bcad017bf551
+2026-12-10 (CT session),TSM,BUY,0.0806,324.26,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",62dbde2bd769
+2026-12-10 (CT session),VST,SELL,0.1528,131.62,"Dec 10 rebalance: I moved AVGO up to a full position after a strong quarter. GOOGL and MSFT, which were holding AVGO's spot until earnings, were trimmed.",207f5c1e2da8
