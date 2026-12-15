@@ -213,3 +213,19 @@ timestamp_ct,ticker,side,shares,price,reason,source_id
 2026-12-11 (CT session),VST,SELL,3.3448,125.45,"Dec 11 rebalance: I'm exiting or trimming this position as I shift Orbit to my highest-conviction growth names plus defensive ETFs, instead of holding weaker stocks just to stay diversified.",5c24d4fa4c24
 2026-12-11 (CT session),XLU,BUY,5.6790,41.81,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",31d753897b45
 2026-12-11 (CT session),XLV,BUY,2.0516,179.46,"Dec 11 rebalance: I'm letting my highest-conviction growth names carry the offense and using a handful of defensive ETFs (SCHD, XLV, XLU) for stability, instead of diluting my best ideas with weaker stocks.",0e87907d5b63
+2026-12-15 (CT session),AMZN,SELL,0.0034,250.87,Sold as part of my regular review.,7b4ddf1fead3
+2026-12-15 (CT session),ANT,BUY,0.0312,129.22,Bought as part of my regular review.,0d44797565d5
+2026-12-15 (CT session),AVGO,BUY,0.0102,349.95,Bought as part of my regular review.,af1aaa3ccb0a
+2026-12-15 (CT session),GOOGL,SELL,0.2926,262.57,Sold as part of my regular review.,efcfe6f89a7e
+2026-12-15 (CT session),HWM,BUY,0.0304,235.12,Bought as part of my regular review.,b13df458ce2a
+2026-12-15 (CT session),LLY,BUY,0.0054,1347.48,Bought as part of my regular review.,afb9ba33e1f7
+2026-12-15 (CT session),META,SELL,0.0022,657.72,Sold as part of my regular review.,ec896e09cca0
+2026-12-15 (CT session),MSFT,BUY,0.0163,422.28,Bought as part of my regular review.,ac6a508ccec2
+2026-12-15 (CT session),MU,SELL,0.0059,743.26,Sold as part of my regular review.,41be41ace6a0
+2026-12-15 (CT session),NVDA,BUY,0.2291,119.22,Bought as part of my regular review.,49c32041c3e6
+2026-12-15 (CT session),PLTR,BUY,0.0392,177.96,Bought as part of my regular review.,f81b6162d454
+2026-12-15 (CT session),SCHD,BUY,0.1980,33.04,Bought as part of my regular review.,6dc3716944bf
+2026-12-15 (CT session),SCHW,SELL,0.0523,89.12,Sold as part of my regular review.,b158f52b6042
+2026-12-15 (CT session),V,BUY,0.0139,417.06,Bought as part of my regular review.,27f0c4c29f00
+2026-12-15 (CT session),XLU,BUY,0.1382,41.89,Bought as part of my regular review.,621ee7fb88ec
+2026-12-15 (CT session),XLV,BUY,0.0384,175.89,Bought as part of my regular review.,63ea751ad25c
