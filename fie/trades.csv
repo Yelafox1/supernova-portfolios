@@ -1,0 +1,16 @@
+timestamp_ct,ticker,side,shares,reason,source_id
+2026-12-16 (start),TSM,OPEN_SNAPSHOT,2.504647,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),ASML,OPEN_SNAPSHOT,0.591200,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),ARGX,OPEN_SNAPSHOT,0.624640,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),NU,OPEN_SNAPSHOT,55.183413,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),GFI,OPEN_SNAPSHOT,18.829026,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),AEM,OPEN_SNAPSHOT,3.988740,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),ONC,OPEN_SNAPSHOT,1.505510,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),IMAX,OPEN_SNAPSHOT,12.876658,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),FRO,OPEN_SNAPSHOT,15.498066,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),DHT,OPEN_SNAPSHOT,32.838114,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),BAM,OPEN_SNAPSHOT,13.039056,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),DLO,OPEN_SNAPSHOT,52.396693,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),GLBE,OPEN_SNAPSHOT,17.027102,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),SGHC,OPEN_SNAPSHOT,56.645280,"starting position, priced at the Dec 15, 2026 close",snapshot
+2026-12-16 (start),IBN,OPEN_SNAPSHOT,16.621622,"starting position, priced at the Dec 15, 2026 close",snapshot
