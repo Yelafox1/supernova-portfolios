@@ -6,7 +6,7 @@ Both records start November 11, 2026. Each portfolio starts at what it was worth
 
 Fox International Equity starts December 16, 2026, measured from the December 15, 2026 close, and is compared with SPY over the same period. Nothing before that is included.
 
-![Fox Cornerstone Equity, Fox Defensive Equity and Fox International Equity vs SPY](chart.png)
+![Fox Cornerstone Equity, Fox Defensive Equity and Fox International Equity vs SPY](performance.png)
 
 Paper portfolios. FCE and FDE: percent return since November 11, 2026. FIE: percent return since its own start, the December 15, 2026 close. Each is compared with SPY over the same period.
 
